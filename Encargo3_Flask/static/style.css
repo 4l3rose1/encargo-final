@@ -1,0 +1,87 @@
+/* style.css (Esquema Blanco, Negro y Gris) */
+
+/* Fondo general: Blanco roto */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F8F8; /* Blanco roto / Gris muy claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal: Fondo Blanco puro y texto Negro */
+.container {
+    background: #FFFFFF; /* Blanco puro */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Sombra oscura para contraste */
+    width: 300px;
+    text-align: center;
+    color: #111111; /* Negro para el texto */
+}
+
+h1, h2 {
+    color: #111111; /* Títulos en negro */
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333333; /* Gris oscuro para las etiquetas */
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border: 1px solid #CCCCCC; /* Borde gris claro */
+    border-radius: 4px;
+}
+
+/* Estilo para los botones: Gris */
+.button {
+    display: block;
+    width: 100%;
+    padding: 20px 15px;
+    margin-bottom: 15px;
+    background-color: #808080; /* Gris medio */
+    color: white; /* Texto del botón en blanco */
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Efecto al pasar el ratón (hover): Gris más oscuro */
+.button:hover {
+    background-color: #555555;
+}
+
+/* Estilo para el recuadro de resultados */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #444444; /* Borde gris oscuro */
+    border-radius: 5px;
+    background-color: #EEEEEE; /* Fondo del resultado gris claro */
+    text-align: left;
+    color: #111111;
+}
+
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: #444444; /* Enlace de vuelta en gris oscuro */
+    text-decoration: none;
+}
